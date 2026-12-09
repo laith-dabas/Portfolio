@@ -1,0 +1,288 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #0b1220;
+    padding: 20px 40px;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+}
+
+nav h2 {
+    color: #5eead4;
+}
+
+#home {
+    padding: 100px 40px;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 60px;
+    color: #32e8f1;
+}
+
+#home h2 {
+    font-size: 28px;
+    color: #17dbbd;
+}
+
+#home p {
+    font-size: 18px;
+    color: #b077de;
+    line-height: 1.6;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #5eead4;
+    color: #111827;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#home a:hover {
+    background-color: white;
+
+}
+
+#about {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 32px;
+    color: #5eead4;
+
+}
+
+#about p {
+    font-size: 18px;
+    color: #5bd5e1;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+
+}
+
+#skills {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+#skills h2 {
+    font-size: 32px;
+    color: #5eead4;
+}
+
+#skills div {
+    display: inline-block;
+    background-color: #1e293b;
+    padding: 50px;
+    margin: 15px;
+    width: 280px;
+    border-radius: 50px;
+    vertical-align: top;
+    text-align: left;
+    border: 1px solid #334155;
+    box-shadow: 0 10px 15px #e0c3c340;
+}
+
+#skills h3 {
+    font-size: 22px;
+    color: #17d9bc;
+
+}
+
+#skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    color: #cbd5e1;
+    margin: 12px 0;
+}
+
+#experience {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+#experience h2 {
+    font-size: 32px;
+    color: #5eead4;
+}
+
+.experience-card {
+    background-color: #1e293b;
+    padding: 30px;
+    max-width: 700px;
+    margin: auto;
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 15px #00000040;
+
+}
+
+.experience-card h3 {
+    font-size: 24px;
+    color: #5eead4;
+
+}
+
+.experience-card p {
+    font-size: 18px;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+#projects {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+#projects h2 {
+    font-size: 32px;
+    color: #5eead4;
+}
+
+.project-card {
+    display: inline-block;
+    background-color: #1e293b;
+    width: 300px;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 15px #00000040;
+    vertical-align: top;
+    transition: 0.3s;
+
+}
+
+.project-card h3 {
+    font-size: 24px;
+    color: #5eead4;
+
+}
+
+.project-card p {
+    font-size: 16px;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #5eead4;
+}
+
+#contact {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 32px;
+    color: #5eead4;
+}
+
+#contact ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+}
+
+#contact a {
+    display: inline-block;
+    color: #5eead4;
+    text-decoration: none;
+    border: 1px solid #5eead4;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    background-color: #5eead4;
+    color: #111827;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        gap: 15px;
+    }
+
+    #home {
+        padding: 60px 20px;
+    }
+
+    #home h1 {
+        font-size: 36px;
+    }
+
+    #home h2 {
+        font-size: 22px;
+    }
+
+    #skills div {
+
+        width: 100%;
+        box-sizing: border-box;
+        padding: 25px;
+        margin: 10px 0;
+    }
+
+    .project-card {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 10px 0;
+    }
+
+    #contact ul {
+        flex-wrap: wrap;
+    }
